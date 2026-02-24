@@ -1,0 +1,2 @@
+-- Initial migration placeholder for Vote4Me MVP.
+-- In a connected environment run: pnpm prisma migrate dev --name init

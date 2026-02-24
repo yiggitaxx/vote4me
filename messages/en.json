@@ -1,0 +1,6 @@
+{
+  "brand": "Vote4Me",
+  "slogan": "Can't decide? Vote4Me.",
+  "nav": {"popular": "Popular", "following": "Following", "create": "Create"},
+  "feeds": {"emptyPopular": "No approved posts yet.", "emptyFollowing": "Follow people to populate your feed."}
+}
